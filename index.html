@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Composed Mind Therapy</title>
+  <meta name="description" content="Brief one-sentence description of your practice or site." />
+  <style>
+    :root {
+      --bg: #fafafa;
+      --ink: #1f2937; /* slate-800 */
+      --muted: #6b7280; /* gray-500 */
+      --brand: #1d4ed8; /* blue-700 */
+      --brand-ink: #fff;
+      --card: #ffffff;
+      --border: #e5e7eb; /* gray-200 */
+      --maxw: 900px;
+    }
+    html, body { height: 100%; }
+    body {
+      margin: 0; font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--ink); background: var(--bg);
+      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+    }
+    .container { max-width: var(--maxw); margin: 0 auto; padding: 1rem; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 1rem 0; position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--border); z-index: 10; }
+    header h1 { font-size: 1.25rem; margin: 0; }
+    nav a { margin-left: 1rem; text-decoration: none; color: var(--ink); border-bottom: 2px solid transparent; padding-bottom: 2px; }
+    nav a:hover, nav a:focus { border-color: var(--ink); }
+
+    #hero { padding: 3rem 0 2rem; text-align: center; }
+    #hero h2 { font-size: clamp(1.75rem, 2vw + 1rem, 2.5rem); margin: 0 0 .5rem; }
+    #hero p { margin: 0 0 1rem; color: var(--muted); }
+    .button { display: inline-block; background: var(--brand); color: var(--brand-ink); padding: .75rem 1rem; border-radius: .5rem; text-decoration: none; }
+    .button:hover { filter: brightness(0.95); }
+
+    section { padding: 2rem 0; }
+    h3 { margin: 0 0 1rem; font-size: 1.25rem; }
+
+    .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+    .cards li { background: var(--card); border: 1px solid var(--border); border-radius: .75rem; padding: 1rem; }
+
+    footer { border-top: 1px solid var(--border); padding: 2rem 0; color: var(--muted); text-align: center; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  </style>
+</head>
+<body>
+  <header class="container" role="banner">
+    <h1>Composed Mind Therapy</h1>
+    <nav aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container" id="main" tabindex="-1">
+    <section id="hero" aria-labelledby="tagline">
+      <h2 id="tagline">Clear. Steady. Helpful.</h2>
+      <p>Short intro sentence that says what you do and for whom.</p>
+      <a class="button" href="mailto:you@yourdomain.com">Email Me</a>
+    </section>
+
+    <section id="services" aria-labelledby="services-heading">
+      <h3 id="services-heading">Services</h3>
+      <ul class="cards">
+        <li>
+          <strong>Individual Sessions</strong><br/>50 minutes. In‑person or telehealth.
+        </li>
+        <li>
+          <strong>Couples</strong><br/>Focused, practical sessions.
+        </li>
+        <li>
+          <strong>Consults</strong><br/>One‑time guidance on specific issues.
+        </li>
+      </ul>
+    </section>
+
+    <section id="about" aria-labelledby="about-heading">
+      <h3 id="about-heading">About</h3>
+      <p>Short bio. Credentials. One line of philosophy. Keep it human.</p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h3 id="contact-heading">Contact</h3>
+      <p>Email: <a href="mailto:you@yourdomain.com">you@yourdomain.com</a></p>
+      <p>Optional: <a href="https://cal.com/yourname" target="_blank" rel="noopener">Book a time</a></p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <small>© <span id="y"></span> Composed Mind Therapy · All rights reserved.</small>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
